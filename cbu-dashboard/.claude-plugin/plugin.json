@@ -1,0 +1,6 @@
+{
+  "name": "cbu-dashboard",
+  "description": "Дашборд банковского сектора ЦБУ Узбекистана",
+  "version": "1.0.0",
+  "author": { "name": "Bounz" }
+}
